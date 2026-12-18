@@ -1,0 +1,11 @@
+Port 22
+MaxAuthTries 6
+PermitRootLogin prohibit-password
+PubkeyAuthentication yes
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+X11Forwarding no
+AllowTcpForwarding yes
+ForceCommand none
+AuthenticationMethods any
+PermitTunnel no

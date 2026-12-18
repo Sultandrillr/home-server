@@ -1,0 +1,15 @@
+NAMES              IMAGE                                          STATUS                    PORTS
+my-own-alexa-api   ghcr.io/sultandrillr/my-own-alexa-api:latest   Up 7 days                 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+postgres           postgres:18                                    Up 11 days (healthy)      127.0.0.1:5432->5432/tcp
+mc-discord-bot     minecraft-discord-bot-mc-bot                   Up 7 weeks                
+mc                 itzg/minecraft-server                          Exited (0) 2 months ago   
+flaresolverr       ghcr.io/flaresolverr/flaresolverr:latest       Up 7 weeks                0.0.0.0:8191->8191/tcp, [::]:8191->8191/tcp, 8192/tcp
+qbittorrent        lscr.io/linuxserver/qbittorrent:latest         Up 3 hours                
+gluetun            qmcgaw/gluetun                                 Up 3 hours (healthy)      1080/tcp, 8000/tcp, 1080/udp, 8388/tcp, 8888/tcp, 8388/udp, 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+prowlarr           lscr.io/linuxserver/prowlarr:latest            Up 7 weeks                0.0.0.0:9696->9696/tcp, [::]:9696->9696/tcp
+sonarr             lscr.io/linuxserver/sonarr:latest              Up 7 weeks                0.0.0.0:8989->8989/tcp, [::]:8989->8989/tcp
+radarr             lscr.io/linuxserver/radarr:latest              Up 7 weeks                0.0.0.0:7878->7878/tcp, [::]:7878->7878/tcp
+jellyseerr         fallenbagel/jellyseerr:latest                  Up 7 weeks                0.0.0.0:5055->5055/tcp, [::]:5055->5055/tcp
+nginx              lscr.io/linuxserver/nginx:latest               Up 7 weeks                0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp
+jellyfin           linuxserver/jellyfin                           Up 7 weeks                0.0.0.0:7359->7359/udp, [::]:7359->7359/udp, 0.0.0.0:8096->8096/tcp, [::]:8096->8096/tcp, 8920/tcp
+nice_wozniak       hello-world                                    Exited (0) 5 months ago   

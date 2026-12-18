@@ -1,0 +1,15 @@
+services:
+ testmc:
+  image: itzg/minecraft-server
+  container_name: testingmc
+  ports:
+   - "25565:25565"
+  environment:
+   EULA: "TRUE"
+   TYPE: "NEOFORGE"
+   VERSION: "1.21.1"
+   MEMORY: "10G"
+  volumes:
+   - ./data:/data
+  stdin_open: true
+  tty: true

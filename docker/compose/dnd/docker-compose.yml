@@ -1,0 +1,19 @@
+services:
+  mc:
+    image: itzg/minecraft-server
+    container_name: mc
+    ports:
+      - "25565:25565"
+    environment:
+      SEED: "-6438427637306258212"
+      EULA: "TRUE"
+      TYPE: "NEOFORGE"
+      NEOFORGE_VERSION: "21.1.248"
+      VERSION: "1.21.1"
+      MEMORY: "10G"
+      VIEW_DISTANCE: "16"
+      SIMULATION_DISTANCE: "12"
+    volumes:
+      - ./data:/data
+    stdin_open: true
+    tty: true

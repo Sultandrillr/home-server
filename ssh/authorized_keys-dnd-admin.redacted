@@ -1,0 +1,1 @@
+command="/usr/local/bin/dnd-control.sh",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty ssh-ed25519 <public-key-redacted>

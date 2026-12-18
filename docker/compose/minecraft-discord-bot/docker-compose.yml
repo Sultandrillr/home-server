@@ -1,0 +1,11 @@
+services:
+  mc-bot:
+    build: .
+    container_name: mc-discord-bot
+    restart: unless-stopped
+    env_file: .env
+    # host network so 127.0.0.1:25565 reaches the Minecraft server
+    network_mode: host
+    volumes:
+      # lets the bot start/stop the Minecraft container
+      - /var/run/docker.sock:/var/run/docker.sock

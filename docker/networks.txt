@@ -1,0 +1,8 @@
+NETWORK ID     NAME               DRIVER    SCOPE
+e8f01f8e2d84   arr_default        bridge    local
+00cb9bd65804   bridge             bridge    local
+7c178c485dd8   dnd_default        bridge    local
+73536ced78e8   host               host      local
+9d2981c9bffb   jellyfin_default   bridge    local
+bb1163f9ecfb   lighting_default   bridge    local
+ad89c4825202   none               null      local

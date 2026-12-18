@@ -1,0 +1,2 @@
+litehtml0.9
+python-pkg_resources

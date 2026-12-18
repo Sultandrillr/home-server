@@ -1,0 +1,7 @@
+Added user rules (see 'ufw status' for running firewall):
+ufw allow 5353/udp
+ufw allow 8096/tcp
+ufw allow 25565/tcp
+ufw allow from 172.17.0.0/16 to any port 8080
+ufw allow in on tailscale0 to any port 22 proto tcp
+ufw allow from <lan-ip>/24 to any port 22 proto tcp
